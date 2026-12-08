@@ -23,6 +23,9 @@
 hs_err_pid*
 replay_pid*
 
+##########
+
+
 
 target/
 !.mvn/wrapper/maven-wrapper.jar
@@ -83,7 +86,7 @@ bin/
 /bin/
 /build/
 /doc/
-##/lib/
+/lib/
 /test-output/
 /allure-results/
 /.classpath
@@ -107,7 +110,7 @@ workspace.xml
 /**/doc/
 /**/bin/
 /**/build/
-##/**/lib/
+/**/lib/
 /**/test-output/
 /**/allure-results/
 /**/report/
@@ -132,7 +135,7 @@ workspace.xml
 
 # Ignore binary
 *.bin
-##*.exe
+*.exe
 *.xpi
 
 # Ignore log
